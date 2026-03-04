@@ -1,0 +1,18 @@
+{
+  "install": {
+    "include": [
+      "^package\\.json$",
+      "^\\.env$"
+    ]
+  },
+  "restart": {
+    "include": [
+      "^server/",
+      "^package\\.json$"
+    ],
+    "exclude": [
+      "^server/database\\.json$"
+    ]
+  },
+  "throttle": 1000
+}

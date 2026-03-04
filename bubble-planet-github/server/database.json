@@ -1,0 +1,140 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "username": "zhangsan",
+      "password": "123456",
+      "nickname": "张三",
+      "phone": "13800138000",
+      "role": "user",
+      "memberLevel": "gold",
+      "totalWashes": 29,
+      "points": 1640,
+      "createdAt": "2026-03-04T03:35:40.445Z",
+      "updatedAt": "2026-03-04T03:35:40.446Z"
+    },
+    {
+      "id": "user2",
+      "username": "lisi",
+      "password": "123456",
+      "nickname": "李四",
+      "phone": "13900139000",
+      "role": "user",
+      "memberLevel": "silver",
+      "totalWashes": 12,
+      "points": 680,
+      "createdAt": "2026-03-04T03:35:40.446Z",
+      "updatedAt": "2026-03-04T03:35:40.446Z"
+    },
+    {
+      "id": "user3",
+      "username": "wangwu",
+      "password": "123456",
+      "nickname": "王五",
+      "phone": "13700137000",
+      "role": "user",
+      "memberLevel": "normal",
+      "totalWashes": 5,
+      "points": 250,
+      "createdAt": "2026-03-04T03:35:40.446Z",
+      "updatedAt": "2026-03-04T03:35:40.446Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "8b478b6d-21f7-4d30-868e-53a9a1772ef2",
+      "userId": "user1",
+      "storeId": "s1",
+      "storeName": "泡泡星球科兴科学园店",
+      "serviceId": "w3",
+      "serviceName": "亮亮洗洗",
+      "servicePrice": 8000,
+      "orderType": "immediate",
+      "ticketNumber": "J606",
+      "status": "completed",
+      "queuePosition": 1,
+      "estimatedWait": 0,
+      "serviceDuration": 12,
+      "createdAt": "2026-03-04T03:37:27.651Z",
+      "updatedAt": "2026-03-04T03:38:09.794Z",
+      "estimatedStartTime": "2026-03-04T03:37:39.546Z",
+      "startedAt": "2026-03-04T03:37:47.261Z",
+      "completedAt": "2026-03-04T03:38:09.794Z"
+    },
+    {
+      "id": "88313c94-e9d4-4813-913f-3e99a1872d5d",
+      "userId": "user2",
+      "storeId": "s1",
+      "storeName": "泡泡星球科兴科学园店",
+      "serviceId": "w2",
+      "serviceName": "认真洗洗",
+      "servicePrice": 6000,
+      "orderType": "immediate",
+      "ticketNumber": "N944",
+      "status": "waiting",
+      "queuePosition": 1,
+      "estimatedWait": 0,
+      "serviceDuration": 8,
+      "createdAt": "2026-03-04T03:37:34.804Z",
+      "updatedAt": "2026-03-04T03:37:34.804Z",
+      "estimatedStartTime": "2026-03-04T03:38:13.754Z"
+    }
+  ],
+  "stores": [
+    {
+      "id": "s1",
+      "name": "泡泡星球科兴科学园店",
+      "address": "科兴科学园负二层-A4区",
+      "queueCount": 2,
+      "isOpen": true,
+      "openTime": "00:00",
+      "closeTime": "24:00"
+    }
+  ],
+  "services": [
+    {
+      "id": "w1",
+      "name": "快速冲冲",
+      "subtitle": "全车大面积污渍闪电去除",
+      "price": 4000,
+      "duration": 4,
+      "features": [
+        "清除全车表层大面积脏污",
+        "轮毂清洗",
+        "全车重点区域仿形风干"
+      ]
+    },
+    {
+      "id": "w2",
+      "name": "认真洗洗",
+      "subtitle": "顽固污渍克星",
+      "price": 6000,
+      "duration": 8,
+      "features": [
+        "清除全车表层大面积脏污及树胶鸟粪虫尸等顽固污渍",
+        "轮毂清洗",
+        "全车极致干燥无残水"
+      ]
+    },
+    {
+      "id": "w3",
+      "name": "亮亮洗洗",
+      "subtitle": "全车闪亮如新",
+      "price": 8000,
+      "duration": 12,
+      "features": [
+        "同认真洗洗全部功能",
+        "漆面增亮 Pro",
+        "全车极致干燥无残水"
+      ]
+    }
+  ],
+  "admins": [
+    {
+      "id": "admin1",
+      "username": "admin",
+      "password": "123456",
+      "name": "系统管理员"
+    }
+  ]
+}

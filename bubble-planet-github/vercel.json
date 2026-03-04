@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server/index.mjs",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "server/index.mjs"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "server/index.mjs"
+    }
+  ],
+  "env": {
+    "JWT_SECRET": "bubble-planet-jwt-secret-2024",
+    "ADMIN_JWT_SECRET": "bubble-planet-admin-secret-2024"
+  }
+}

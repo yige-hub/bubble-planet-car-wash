@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: bubble-planet-car-wash
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: node server/index.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        value: bubble-planet-jwt-secret-2024
+      - key: ADMIN_JWT_SECRET
+        value: bubble-planet-admin-secret-2024

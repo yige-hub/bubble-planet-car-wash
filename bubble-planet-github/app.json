@@ -1,0 +1,28 @@
+{
+  "name": "泡泡星球无人洗车",
+  "description": "无人洗车门店小程序 - 实时队列系统",
+  "repository": "https://github.com/yourusername/bubble-planet-car-wash",
+  "logo": "",
+  "keywords": ["node", "express", "websocket", "car-wash"],
+  "image": "heroku/nodejs",
+  "env": {
+    "JWT_SECRET": {
+      "description": "JWT 密钥用于用户认证",
+      "value": "bubble-planet-jwt-secret-2024"
+    },
+    "ADMIN_JWT_SECRET": {
+      "description": "JWT 密钥用于管理员认证",
+      "value": "bubble-planet-admin-secret-2024"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}
